@@ -1,14 +1,10 @@
--- =====================================================
--- SubControl - Script de criação do banco de dados
--- Como importar pelo terminal:  mysql -u root -p < banco.sql
+-- SubControl
 --
--- USUÁRIO DE TESTE (para a apresentação):
+-- USUÁRIO DE TESTE:
 --   E-mail: teste@subcontrol.com
 --   Senha:  123456
 --
--- ATENÇÃO: rodar este script de novo APAGA as tabelas
--- e recria tudo do zero (útil para "resetar" a demonstração).
--- =====================================================
+
 
 -- Garante que os acentos (Música, Educação) sejam gravados corretamente
 SET NAMES utf8mb4;
